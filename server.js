@@ -14,6 +14,7 @@ const menu = [
   { id: 5, name: "asdasdsa Salad", price: 200 },
   { id: 6, name: "asdsada Platteasdsadsar", price: 499 },
   { id: 7, name: "New Dish", price: 299 }
+  { id: 8, name: "Fish", price: 359 }
 ];
 
 // Serve static frontend
